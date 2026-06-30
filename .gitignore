@@ -1,0 +1,19 @@
+# Папки сборки
+bin/
+obj/
+
+# Файлы Visual Studio
+*.user
+*.suo
+*.vs/
+.vs/
+
+# Логи
+*.log
+
+# Настройки пользователя
+appsettings.Development.json
+appsettings.Production.json
+
+# Пакеты NuGet (папка)
+packages/
